@@ -1,0 +1,8 @@
+# Lake's build products and the Mathlib checkout
+.lake/
+
+# Session handoff notes: they name local folders and are not part of the kit
+gln-handoff*.md
+
+.DS_Store
+__pycache__/

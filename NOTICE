@@ -1,0 +1,40 @@
+gln-statement-check
+Copyright 2026 apolloh0
+
+This repository's own Lean files and scripts are licensed under the Apache License, Version 2.0
+(see LICENSE). results/NOTES.md and README.md are licensed under CC BY 4.0.
+
+It includes files from other projects:
+
+1. Challenge.lean and comparator.json
+   From https://github.com/constantterm/gln at commit 2e2c0bfdd88e, by that repository's anonymous
+   author. Licensed under the Apache License, Version 2.0. Included unmodified; their SHA-256
+   values are those published at https://math.mit.edu/~drew/gln/.
+
+   The statements in results/Anchors.lean and results/MathlibCopies.lean are modified forms of
+   clauses of Challenge.lean: the challenge's helper definitions are written out so that each
+   statement uses Mathlib vocabulary only. results/elaborated.txt and results/elaborated.prev.txt
+   print those statements and the challenge's clauses in elaborated form.
+
+2. downloads/ExtendedRiemannHypothesis/ExtendedRiemannHypothesis.lean
+   From https://github.com/AndrewVSutherland/alpoge-anon-claude at commit d4095ece07ab. Licensed
+   under the Apache License, Version 2.0. Included unmodified. The statement is also copied into
+   results/CrossChecks.lean. That repository's NOTICE says:
+
+     Alpöge–Anonymous–Claude Lean proofs: readable edition
+
+     Original source (the archives in original/, the Lean code derived from them in projects/,
+     and the published statements in statements/):
+     Copyright 2026 Levent Alpöge
+
+     Readable edition (renaming, edits, directory layout, tools), the explorer (explorer/), and
+     the standalone statements and bridges in further/ (whose definitions are copied from the
+     original source; the bridges in further/formal-conjectures/ also contain statements copied
+     from Formal Conjectures, https://github.com/google-deepmind/formal-conjectures, Apache
+     License 2.0):
+     Copyright 2026 Andrew V. Sutherland
+
+     Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The project depends on Mathlib (https://github.com/leanprover-community/mathlib4), which is not
+included and is licensed separately under the Apache License, Version 2.0.

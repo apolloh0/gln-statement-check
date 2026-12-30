@@ -1,0 +1,622 @@
+[21:11:46] start build: lake build Challenge Anchors Witnesses DedekindZeta Cyclotomic CyclotomicInertia DirichletL CrossChecks
+ℹ [8924/8939] Built Cyclotomic (11s)
+info: results/Cyclotomic.lean:111:0: 'exists_continuous_infinite_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+[21:12:06] build running, 20 s; built so far: Cyclotomic.olean 
+ℹ [8926/8939] Built CyclotomicInertia (13s)
+info: results/CyclotomicInertia.lean:644:0: 'Cyclo.finitely_ramified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/CyclotomicInertia.lean:645:0: 'Cyclo.exists_maximal_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/CyclotomicInertia.lean:646:0: 'Cyclo.infinite_inertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/CyclotomicInertia.lean:647:0: 'Cyclo.not_finite_inertia_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/CyclotomicInertia.lean:648:0: 'Cyclo.exists_mem_inertia_of_isPrimitiveRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/CyclotomicInertia.lean:649:0: 'Cyclo.local_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+[21:12:26] build running, 40 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:12:46] build running, 60 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:13:06] build running, 80 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:13:26] build running, 100 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:13:46] build running, 120 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:14:06] build running, 140 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:14:26] build running, 160 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:14:46] build running, 180 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:15:06] build running, 200 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:15:26] build running, 220 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:15:46] build running, 240 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:16:06] build running, 260 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:16:26] build running, 280 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:16:46] build running, 300 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:17:06] build running, 320 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:17:26] build running, 340 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:17:46] build running, 360 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:18:06] build running, 380 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:18:26] build running, 400 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:18:46] build running, 420 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:19:06] build running, 440 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:19:26] build running, 460 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:19:46] build running, 480 s; built so far: Cyclotomic.olean CyclotomicInertia.olean 
+[21:20:06] build running, 500 s; built so far: Challenge.olean Cyclotomic.olean CyclotomicInertia.olean 
+⚠ [8928/8939] Built Challenge (504s)
+warning: Challenge.lean:412:9: declaration uses `sorry`
+warning: Challenge.lean:446:9: declaration uses `sorry`
+warning: Challenge.lean:562:8: declaration uses `sorry`
+warning: Challenge.lean:594:8: declaration uses `sorry`
+warning: Challenge.lean:596:8: declaration uses `sorry`
+warning: Challenge.lean:694:9: declaration uses `sorry`
+warning: Challenge.lean:1083:6: declaration uses `sorry`
+warning: Challenge.lean:1172:8: declaration uses `sorry`
+warning: Challenge.lean:1202:9: declaration uses `sorry`
+warning: Challenge.lean:1294:9: declaration uses `sorry`
+warning: Challenge.lean:1513:8: declaration uses `sorry`
+warning: Challenge.lean:1676:8: declaration uses `sorry`
+warning: Challenge.lean:1705:9: declaration uses `sorry`
+warning: Challenge.lean:1737:9: declaration uses `sorry`
+warning: Challenge.lean:1821:8: declaration uses `sorry`
+warning: Challenge.lean:1827:8: declaration uses `sorry`
+warning: Challenge.lean:1846:8: declaration uses `sorry`
+warning: Challenge.lean:1851:8: declaration uses `sorry`
+warning: Challenge.lean:1853:8: declaration uses `sorry`
+warning: Challenge.lean:1855:8: declaration uses `sorry`
+warning: Challenge.lean:1862:8: declaration uses `sorry`
+warning: Challenge.lean:1864:9: declaration uses `sorry`
+warning: Challenge.lean:1866:9: declaration uses `sorry`
+warning: Challenge.lean:1883:8: declaration uses `sorry`
+warning: Challenge.lean:1897:8: declaration uses `sorry`
+warning: Challenge.lean:1927:9: declaration uses `sorry`
+warning: Challenge.lean:1952:9: declaration uses `sorry`
+warning: Challenge.lean:1979:8: declaration uses `sorry`
+warning: Challenge.lean:1986:8: declaration uses `sorry`
+warning: Challenge.lean:1991:8: declaration uses `sorry`
+warning: Challenge.lean:2006:8: declaration uses `sorry`
+warning: Challenge.lean:2008:8: declaration uses `sorry`
+warning: Challenge.lean:2010:8: declaration uses `sorry`
+warning: Challenge.lean:2012:8: declaration uses `sorry`
+warning: Challenge.lean:2041:8: declaration uses `sorry`
+warning: Challenge.lean:2045:8: declaration uses `sorry`
+warning: Challenge.lean:2052:9: declaration uses `sorry`
+warning: Challenge.lean:2172:9: declaration uses `sorry`
+warning: Challenge.lean:2574:8: declaration uses `sorry`
+warning: Challenge.lean:2744:9: declaration uses `sorry`
+warning: Challenge.lean:2766:9: declaration uses `sorry`
+warning: Challenge.lean:2816:8: declaration uses `sorry`
+warning: Challenge.lean:2833:8: declaration uses `sorry`
+warning: Challenge.lean:2860:8: declaration uses `sorry`
+warning: Challenge.lean:2871:8: declaration uses `sorry`
+warning: Challenge.lean:2873:8: declaration uses `sorry`
+warning: Challenge.lean:2886:9: declaration uses `sorry`
+warning: Challenge.lean:2894:9: declaration uses `sorry`
+warning: Challenge.lean:2896:9: declaration uses `sorry`
+warning: Challenge.lean:2898:9: declaration uses `sorry`
+warning: Challenge.lean:2900:8: declaration uses `sorry`
+warning: Challenge.lean:2908:8: declaration uses `sorry`
+warning: Challenge.lean:2912:9: declaration uses `sorry`
+warning: Challenge.lean:2932:8: declaration uses `sorry`
+warning: Challenge.lean:2934:8: declaration uses `sorry`
+warning: Challenge.lean:2956:8: declaration uses `sorry`
+warning: Challenge.lean:3015:8: declaration uses `sorry`
+warning: Challenge.lean:3055:8: declaration uses `sorry`
+warning: Challenge.lean:3058:8: declaration uses `sorry`
+warning: Challenge.lean:3061:8: declaration uses `sorry`
+warning: Challenge.lean:3064:8: declaration uses `sorry`
+warning: Challenge.lean:3079:16: declaration uses `sorry`
+warning: Challenge.lean:3081:8: declaration uses `sorry`
+warning: Challenge.lean:3124:9: declaration uses `sorry`
+warning: Challenge.lean:3151:9: declaration uses `sorry`
+warning: Challenge.lean:3158:8: declaration uses `sorry`
+warning: Challenge.lean:3165:8: declaration uses `sorry`
+warning: Challenge.lean:3170:8: declaration uses `sorry`
+warning: Challenge.lean:3193:8: declaration uses `sorry`
+warning: Challenge.lean:3206:8: declaration uses `sorry`
+warning: Challenge.lean:3213:8: declaration uses `sorry`
+warning: Challenge.lean:3215:8: declaration uses `sorry`
+warning: Challenge.lean:3217:8: declaration uses `sorry`
+warning: Challenge.lean:3220:8: declaration uses `sorry`
+warning: Challenge.lean:3229:8: declaration uses `sorry`
+warning: Challenge.lean:3234:8: declaration uses `sorry`
+warning: Challenge.lean:3237:8: declaration uses `sorry`
+warning: Challenge.lean:3239:8: declaration uses `sorry`
+warning: Challenge.lean:3267:8: declaration uses `sorry`
+warning: Challenge.lean:3269:8: declaration uses `sorry`
+warning: Challenge.lean:3273:8: declaration uses `sorry`
+warning: Challenge.lean:3303:8: declaration uses `sorry`
+warning: Challenge.lean:3326:8: declaration uses `sorry`
+warning: Challenge.lean:3413:8: declaration uses `sorry`
+warning: Challenge.lean:3435:8: declaration uses `sorry`
+warning: Challenge.lean:3457:8: declaration uses `sorry`
+warning: Challenge.lean:3459:8: declaration uses `sorry`
+warning: Challenge.lean:3461:8: declaration uses `sorry`
+warning: Challenge.lean:3464:8: declaration uses `sorry`
+warning: Challenge.lean:3467:8: declaration uses `sorry`
+warning: Challenge.lean:3472:8: declaration uses `sorry`
+warning: Challenge.lean:3474:8: declaration uses `sorry`
+warning: Challenge.lean:3500:8: declaration uses `sorry`
+warning: Challenge.lean:3504:8: declaration uses `sorry`
+warning: Challenge.lean:3532:8: declaration uses `sorry`
+warning: Challenge.lean:3539:8: declaration uses `sorry`
+warning: Challenge.lean:3541:8: declaration uses `sorry`
+warning: Challenge.lean:3544:8: declaration uses `sorry`
+warning: Challenge.lean:3546:8: declaration uses `sorry`
+warning: Challenge.lean:3615:9: declaration uses `sorry`
+warning: Challenge.lean:3628:16: declaration uses `sorry`
+warning: Challenge.lean:3631:8: declaration uses `sorry`
+warning: Challenge.lean:3656:9: declaration uses `sorry`
+warning: Challenge.lean:3680:8: declaration uses `sorry`
+warning: Challenge.lean:3732:9: declaration uses `sorry`
+warning: Challenge.lean:3736:9: declaration uses `sorry`
+warning: Challenge.lean:3742:8: declaration uses `sorry`
+warning: Challenge.lean:3755:8: declaration uses `sorry`
+warning: Challenge.lean:3757:8: declaration uses `sorry`
+warning: Challenge.lean:3923:8: declaration uses `sorry`
+warning: Challenge.lean:4425:8: declaration uses `sorry`
+warning: Challenge.lean:4514:9: declaration uses `sorry`
+warning: Challenge.lean:4544:8: declaration uses `sorry`
+warning: Challenge.lean:4603:6: declaration uses `sorry`
+warning: Challenge.lean:4630:8: declaration uses `sorry`
+warning: Challenge.lean:4688:6: declaration uses `sorry`
+warning: Challenge.lean:4815:8: declaration uses `sorry`
+warning: Challenge.lean:4817:8: declaration uses `sorry`
+warning: Challenge.lean:4819:8: declaration uses `sorry`
+warning: Challenge.lean:4821:8: declaration uses `sorry`
+warning: Challenge.lean:4823:8: declaration uses `sorry`
+warning: Challenge.lean:4826:8: declaration uses `sorry`
+warning: Challenge.lean:4990:8: declaration uses `sorry`
+warning: Challenge.lean:5033:8: declaration uses `sorry`
+warning: Challenge.lean:5035:8: declaration uses `sorry`
+warning: Challenge.lean:5073:9: declaration uses `sorry`
+warning: Challenge.lean:5078:9: declaration uses `sorry`
+warning: Challenge.lean:5167:9: declaration uses `sorry`
+warning: Challenge.lean:5186:9: declaration uses `sorry`
+warning: Challenge.lean:5221:8: declaration uses `sorry`
+warning: Challenge.lean:5227:8: declaration uses `sorry`
+warning: Challenge.lean:5229:8: declaration uses `sorry`
+warning: Challenge.lean:5246:8: declaration uses `sorry`
+warning: Challenge.lean:5337:8: declaration uses `sorry`
+warning: Challenge.lean:5343:8: declaration uses `sorry`
+warning: Challenge.lean:5517:8: declaration uses `sorry`
+warning: Challenge.lean:5519:9: declaration uses `sorry`
+warning: Challenge.lean:5550:8: declaration uses `sorry`
+warning: Challenge.lean:5571:8: declaration uses `sorry`
+warning: Challenge.lean:5573:8: declaration uses `sorry`
+warning: Challenge.lean:5575:8: declaration uses `sorry`
+warning: Challenge.lean:5577:8: declaration uses `sorry`
+warning: Challenge.lean:5602:8: declaration uses `sorry`
+warning: Challenge.lean:5610:8: declaration uses `sorry`
+warning: Challenge.lean:5615:8: declaration uses `sorry`
+warning: Challenge.lean:5640:8: declaration uses `sorry`
+warning: Challenge.lean:5642:8: declaration uses `sorry`
+warning: Challenge.lean:5644:8: declaration uses `sorry`
+warning: Challenge.lean:5679:9: declaration uses `sorry`
+warning: Challenge.lean:5689:8: declaration uses `sorry`
+warning: Challenge.lean:5732:8: declaration uses `sorry`
+warning: Challenge.lean:5737:8: declaration uses `sorry`
+warning: Challenge.lean:5765:8: declaration uses `sorry`
+warning: Challenge.lean:5794:8: declaration uses `sorry`
+warning: Challenge.lean:5799:8: declaration uses `sorry`
+warning: Challenge.lean:5862:16: declaration uses `sorry`
+warning: Challenge.lean:5907:8: declaration uses `sorry`
+warning: Challenge.lean:6121:8: declaration uses `sorry`
+warning: Challenge.lean:6125:8: declaration uses `sorry`
+warning: Challenge.lean:6138:8: declaration uses `sorry`
+warning: Challenge.lean:6148:8: declaration uses `sorry`
+warning: Challenge.lean:6150:8: declaration uses `sorry`
+warning: Challenge.lean:6181:9: declaration uses `sorry`
+warning: Challenge.lean:6410:9: declaration uses `sorry`
+warning: Challenge.lean:6693:8: declaration uses `sorry`
+warning: Challenge.lean:6712:9: declaration uses `sorry`
+warning: Challenge.lean:6717:6: declaration uses `sorry`
+warning: Challenge.lean:6719:6: declaration uses `sorry`
+warning: Challenge.lean:6732:6: declaration uses `sorry`
+warning: Challenge.lean:6735:17: declaration uses `sorry`
+warning: Challenge.lean:6738:9: declaration uses `sorry`
+warning: Challenge.lean:6740:9: declaration uses `sorry`
+warning: Challenge.lean:6747:28: declaration uses `sorry`
+warning: Challenge.lean:6751:9: declaration uses `sorry`
+warning: Challenge.lean:6758:9: declaration uses `sorry`
+warning: Challenge.lean:6760:9: declaration uses `sorry`
+warning: Challenge.lean:6762:9: declaration uses `sorry`
+warning: Challenge.lean:6764:9: declaration uses `sorry`
+warning: Challenge.lean:6766:9: declaration uses `sorry`
+warning: Challenge.lean:6768:9: declaration uses `sorry`
+warning: Challenge.lean:6861:8: declaration uses `sorry`
+warning: Challenge.lean:6864:8: declaration uses `sorry`
+warning: Challenge.lean:7018:9: declaration uses `sorry`
+warning: Challenge.lean:7044:9: declaration uses `sorry`
+warning: Challenge.lean:7092:6: declaration uses `sorry`
+warning: Challenge.lean:7095:6: declaration uses `sorry`
+warning: Challenge.lean:7289:9: declaration uses `sorry`
+warning: Challenge.lean:7324:9: declaration uses `sorry`
+warning: Challenge.lean:7326:9: declaration uses `sorry`
+warning: Challenge.lean:7328:9: declaration uses `sorry`
+warning: Challenge.lean:7350:9: declaration uses `sorry`
+warning: Challenge.lean:7412:6: declaration uses `sorry`
+warning: Challenge.lean:7549:8: declaration uses `sorry`
+warning: Challenge.lean:7552:8: declaration uses `sorry`
+warning: Challenge.lean:7581:8: declaration uses `sorry`
+warning: Challenge.lean:8012:9: declaration uses `sorry`
+warning: Challenge.lean:8723:8: declaration uses `sorry`
+warning: Challenge.lean:9527:28: declaration uses `sorry`
+warning: Challenge.lean:9529:28: declaration uses `sorry`
+warning: Challenge.lean:9742:8: declaration uses `sorry`
+warning: Challenge.lean:10166:8: declaration uses `sorry`
+warning: Challenge.lean:10176:16: declaration uses `sorry`
+warning: Challenge.lean:10180:16: declaration uses `sorry`
+warning: Challenge.lean:10188:16: declaration uses `sorry`
+warning: Challenge.lean:10200:16: declaration uses `sorry`
+warning: Challenge.lean:10202:16: declaration uses `sorry`
+warning: Challenge.lean:10204:16: declaration uses `sorry`
+warning: Challenge.lean:10206:16: declaration uses `sorry`
+warning: Challenge.lean:10208:16: declaration uses `sorry`
+warning: Challenge.lean:10240:9: declaration uses `sorry`
+warning: Challenge.lean:10242:15: declaration uses `sorry`
+warning: Challenge.lean:10254:8: declaration uses `sorry`
+warning: Challenge.lean:10300:16: declaration uses `sorry`
+warning: Challenge.lean:10302:8: declaration uses `sorry`
+warning: Challenge.lean:10304:16: declaration uses `sorry`
+warning: Challenge.lean:10306:16: declaration uses `sorry`
+warning: Challenge.lean:10308:16: declaration uses `sorry`
+warning: Challenge.lean:10310:8: declaration uses `sorry`
+warning: Challenge.lean:10312:8: declaration uses `sorry`
+warning: Challenge.lean:10341:18: declaration uses `sorry`
+warning: Challenge.lean:10343:16: declaration uses `sorry`
+warning: Challenge.lean:10345:16: declaration uses `sorry`
+warning: Challenge.lean:10349:16: declaration uses `sorry`
+warning: Challenge.lean:10351:16: declaration uses `sorry`
+warning: Challenge.lean:10353:16: declaration uses `sorry`
+warning: Challenge.lean:10355:8: declaration uses `sorry`
+warning: Challenge.lean:10365:26: declaration uses `sorry`
+warning: Challenge.lean:10367:20: declaration uses `sorry`
+warning: Challenge.lean:10370:26: declaration uses `sorry`
+warning: Challenge.lean:10397:8: declaration uses `sorry`
+warning: Challenge.lean:10399:8: declaration uses `sorry`
+warning: Challenge.lean:10402:8: declaration uses `sorry`
+warning: Challenge.lean:10418:20: declaration uses `sorry`
+warning: Challenge.lean:10420:20: declaration uses `sorry`
+warning: Challenge.lean:10456:8: declaration uses `sorry`
+warning: Challenge.lean:10460:8: declaration uses `sorry`
+warning: Challenge.lean:10462:8: declaration uses `sorry`
+warning: Challenge.lean:10493:18: declaration uses `sorry`
+warning: Challenge.lean:10495:16: declaration uses `sorry`
+warning: Challenge.lean:10497:16: declaration uses `sorry`
+warning: Challenge.lean:10513:16: declaration uses `sorry`
+warning: Challenge.lean:10539:16: declaration uses `sorry`
+warning: Challenge.lean:10541:8: declaration uses `sorry`
+warning: Challenge.lean:10543:16: declaration uses `sorry`
+warning: Challenge.lean:10545:16: declaration uses `sorry`
+warning: Challenge.lean:10713:9: declaration uses `sorry`
+warning: Challenge.lean:10717:20: declaration uses `sorry`
+warning: Challenge.lean:10721:16: declaration uses `sorry`
+warning: Challenge.lean:10728:16: declaration uses `sorry`
+warning: Challenge.lean:10751:8: declaration uses `sorry`
+warning: Challenge.lean:10759:9: declaration uses `sorry`
+warning: Challenge.lean:10763:8: declaration uses `sorry`
+warning: Challenge.lean:10831:16: declaration uses `sorry`
+warning: Challenge.lean:10833:16: declaration uses `sorry`
+warning: Challenge.lean:11148:8: declaration uses `sorry`
+warning: Challenge.lean:11176:8: declaration uses `sorry`
+warning: Challenge.lean:11178:8: declaration uses `sorry`
+warning: Challenge.lean:11180:8: declaration uses `sorry`
+warning: Challenge.lean:11182:8: declaration uses `sorry`
+warning: Challenge.lean:11191:8: declaration uses `sorry`
+warning: Challenge.lean:11201:16: declaration uses `sorry`
+warning: Challenge.lean:11222:16: declaration uses `sorry`
+warning: Challenge.lean:11224:8: declaration uses `sorry`
+warning: Challenge.lean:11226:8: declaration uses `sorry`
+warning: Challenge.lean:11228:16: declaration uses `sorry`
+warning: Challenge.lean:11230:16: declaration uses `sorry`
+warning: Challenge.lean:11280:16: declaration uses `sorry`
+warning: Challenge.lean:11282:16: declaration uses `sorry`
+warning: Challenge.lean:11311:8: declaration uses `sorry`
+warning: Challenge.lean:11330:8: declaration uses `sorry`
+warning: Challenge.lean:11332:16: declaration uses `sorry`
+warning: Challenge.lean:11334:16: declaration uses `sorry`
+warning: Challenge.lean:11336:16: declaration uses `sorry`
+warning: Challenge.lean:11338:16: declaration uses `sorry`
+warning: Challenge.lean:11361:16: declaration uses `sorry`
+warning: Challenge.lean:11363:8: declaration uses `sorry`
+warning: Challenge.lean:11365:8: declaration uses `sorry`
+warning: Challenge.lean:11367:8: declaration uses `sorry`
+warning: Challenge.lean:11387:8: declaration uses `sorry`
+warning: Challenge.lean:11389:8: declaration uses `sorry`
+warning: Challenge.lean:11409:15: declaration uses `sorry`
+warning: Challenge.lean:11428:16: declaration uses `sorry`
+warning: Challenge.lean:11452:8: declaration uses `sorry`
+warning: Challenge.lean:11454:8: declaration uses `sorry`
+warning: Challenge.lean:11456:8: declaration uses `sorry`
+warning: Challenge.lean:11458:8: declaration uses `sorry`
+warning: Challenge.lean:11564:15: declaration uses `sorry`
+warning: Challenge.lean:11576:16: declaration uses `sorry`
+warning: Challenge.lean:11588:16: declaration uses `sorry`
+warning: Challenge.lean:11656:16: declaration uses `sorry`
+warning: Challenge.lean:11658:8: declaration uses `sorry`
+warning: Challenge.lean:11671:16: declaration uses `sorry`
+warning: Challenge.lean:11673:16: declaration uses `sorry`
+warning: Challenge.lean:11675:16: declaration uses `sorry`
+warning: Challenge.lean:11924:15: declaration uses `sorry`
+warning: Challenge.lean:11926:8: declaration uses `sorry`
+warning: Challenge.lean:11928:18: declaration uses `sorry`
+warning: Challenge.lean:11936:9: declaration uses `sorry`
+warning: Challenge.lean:11938:16: declaration uses `sorry`
+warning: Challenge.lean:11940:16: declaration uses `sorry`
+warning: Challenge.lean:11991:8: declaration uses `sorry`
+warning: Challenge.lean:11993:9: declaration uses `sorry`
+warning: Challenge.lean:11995:16: declaration uses `sorry`
+warning: Challenge.lean:11997:16: declaration uses `sorry`
+warning: Challenge.lean:11999:16: declaration uses `sorry`
+warning: Challenge.lean:12001:8: declaration uses `sorry`
+warning: Challenge.lean:12003:8: declaration uses `sorry`
+warning: Challenge.lean:12005:8: declaration uses `sorry`
+warning: Challenge.lean:12007:8: declaration uses `sorry`
+warning: Challenge.lean:12009:8: declaration uses `sorry`
+warning: Challenge.lean:12011:16: declaration uses `sorry`
+warning: Challenge.lean:12015:8: declaration uses `sorry`
+warning: Challenge.lean:12017:16: declaration uses `sorry`
+warning: Challenge.lean:12049:8: declaration uses `sorry`
+warning: Challenge.lean:12051:8: declaration uses `sorry`
+warning: Challenge.lean:12053:8: declaration uses `sorry`
+warning: Challenge.lean:12055:8: declaration uses `sorry`
+warning: Challenge.lean:12057:8: declaration uses `sorry`
+warning: Challenge.lean:12064:16: declaration uses `sorry`
+warning: Challenge.lean:12066:16: declaration uses `sorry`
+warning: Challenge.lean:12068:16: declaration uses `sorry`
+warning: Challenge.lean:12070:8: declaration uses `sorry`
+warning: Challenge.lean:12121:8: declaration uses `sorry`
+warning: Challenge.lean:12124:8: declaration uses `sorry`
+warning: Challenge.lean:12130:8: declaration uses `sorry`
+warning: Challenge.lean:12132:8: declaration uses `sorry`
+warning: Challenge.lean:12136:8: declaration uses `sorry`
+warning: Challenge.lean:12138:8: declaration uses `sorry`
+warning: Challenge.lean:12156:8: declaration uses `sorry`
+warning: Challenge.lean:12170:8: declaration uses `sorry`
+warning: Challenge.lean:12245:16: declaration uses `sorry`
+warning: Challenge.lean:12249:8: declaration uses `sorry`
+warning: Challenge.lean:12505:8: declaration uses `sorry`
+warning: Challenge.lean:12531:15: declaration uses `sorry`
+warning: Challenge.lean:12535:16: declaration uses `sorry`
+warning: Challenge.lean:12560:16: declaration uses `sorry`
+warning: Challenge.lean:12621:16: declaration uses `sorry`
+warning: Challenge.lean:12623:16: declaration uses `sorry`
+warning: Challenge.lean:12650:8: declaration uses `sorry`
+warning: Challenge.lean:12652:16: declaration uses `sorry`
+warning: Challenge.lean:12711:8: declaration uses `sorry`
+warning: Challenge.lean:12713:8: declaration uses `sorry`
+warning: Challenge.lean:12715:8: declaration uses `sorry`
+warning: Challenge.lean:12751:8: declaration uses `sorry`
+warning: Challenge.lean:12756:16: declaration uses `sorry`
+warning: Challenge.lean:12758:8: declaration uses `sorry`
+warning: Challenge.lean:12760:16: declaration uses `sorry`
+warning: Challenge.lean:12762:16: declaration uses `sorry`
+warning: Challenge.lean:12764:16: declaration uses `sorry`
+warning: Challenge.lean:12766:20: declaration uses `sorry`
+warning: Challenge.lean:12811:8: declaration uses `sorry`
+warning: Challenge.lean:12813:8: declaration uses `sorry`
+warning: Challenge.lean:12842:9: declaration uses `sorry`
+warning: Challenge.lean:12844:8: declaration uses `sorry`
+warning: Challenge.lean:12873:9: declaration uses `sorry`
+warning: Challenge.lean:13103:8: declaration uses `sorry`
+warning: Challenge.lean:13105:8: declaration uses `sorry`
+warning: Challenge.lean:13113:18: declaration uses `sorry`
+warning: Challenge.lean:13115:16: declaration uses `sorry`
+warning: Challenge.lean:13117:8: declaration uses `sorry`
+warning: Challenge.lean:13119:8: declaration uses `sorry`
+warning: Challenge.lean:13121:8: declaration uses `sorry`
+warning: Challenge.lean:13123:8: declaration uses `sorry`
+warning: Challenge.lean:13127:8: declaration uses `sorry`
+warning: Challenge.lean:13249:8: declaration uses `sorry`
+warning: Challenge.lean:13296:8: declaration uses `sorry`
+warning: Challenge.lean:13298:8: declaration uses `sorry`
+warning: Challenge.lean:13300:8: declaration uses `sorry`
+warning: Challenge.lean:13302:8: declaration uses `sorry`
+warning: Challenge.lean:13747:8: declaration uses `sorry`
+warning: Challenge.lean:13749:8: declaration uses `sorry`
+warning: Challenge.lean:13751:8: declaration uses `sorry`
+warning: Challenge.lean:13790:8: declaration uses `sorry`
+warning: Challenge.lean:13826:16: declaration uses `sorry`
+warning: Challenge.lean:13833:8: declaration uses `sorry`
+warning: Challenge.lean:13837:8: declaration uses `sorry`
+warning: Challenge.lean:13895:8: declaration uses `sorry`
+warning: Challenge.lean:13907:8: declaration uses `sorry`
+warning: Challenge.lean:13915:8: declaration uses `sorry`
+warning: Challenge.lean:13939:8: declaration uses `sorry`
+warning: Challenge.lean:14054:8: declaration uses `sorry`
+warning: Challenge.lean:14134:8: declaration uses `sorry`
+warning: Challenge.lean:14136:8: declaration uses `sorry`
+warning: Challenge.lean:14138:8: declaration uses `sorry`
+warning: Challenge.lean:14140:8: declaration uses `sorry`
+warning: Challenge.lean:14146:8: declaration uses `sorry`
+warning: Challenge.lean:14184:8: declaration uses `sorry`
+warning: Challenge.lean:14204:8: declaration uses `sorry`
+warning: Challenge.lean:14226:8: declaration uses `sorry`
+warning: Challenge.lean:14267:8: declaration uses `sorry`
+warning: Challenge.lean:14328:16: declaration uses `sorry`
+warning: Challenge.lean:14332:16: declaration uses `sorry`
+warning: Challenge.lean:14334:16: declaration uses `sorry`
+warning: Challenge.lean:14367:8: declaration uses `sorry`
+warning: Challenge.lean:14369:8: declaration uses `sorry`
+warning: Challenge.lean:14371:8: declaration uses `sorry`
+warning: Challenge.lean:14373:8: declaration uses `sorry`
+warning: Challenge.lean:14590:8: declaration uses `sorry`
+warning: Challenge.lean:14592:8: declaration uses `sorry`
+warning: Challenge.lean:14594:8: declaration uses `sorry`
+warning: Challenge.lean:14596:8: declaration uses `sorry`
+warning: Challenge.lean:14686:8: declaration uses `sorry`
+warning: Challenge.lean:14713:8: declaration uses `sorry`
+warning: Challenge.lean:14715:8: declaration uses `sorry`
+warning: Challenge.lean:14720:8: declaration uses `sorry`
+warning: Challenge.lean:14724:8: declaration uses `sorry`
+warning: Challenge.lean:14730:8: declaration uses `sorry`
+warning: Challenge.lean:14752:8: declaration uses `sorry`
+warning: Challenge.lean:14836:8: declaration uses `sorry`
+warning: Challenge.lean:14846:8: declaration uses `sorry`
+warning: Challenge.lean:14848:8: declaration uses `sorry`
+warning: Challenge.lean:14937:8: declaration uses `sorry`
+warning: Challenge.lean:14958:9: declaration uses `sorry`
+warning: Challenge.lean:15033:8: declaration uses `sorry`
+warning: Challenge.lean:15035:16: declaration uses `sorry`
+warning: Challenge.lean:15100:8: declaration uses `sorry`
+warning: Challenge.lean:15194:9: declaration uses `sorry`
+warning: Challenge.lean:15614:16: declaration uses `sorry`
+warning: Challenge.lean:15616:8: declaration uses `sorry`
+warning: Challenge.lean:15676:8: declaration uses `sorry`
+warning: Challenge.lean:15706:8: declaration uses `sorry`
+warning: Challenge.lean:15712:8: declaration uses `sorry`
+warning: Challenge.lean:15894:9: declaration uses `sorry`
+warning: Challenge.lean:16010:8: declaration uses `sorry`
+warning: Challenge.lean:16340:8: declaration uses `sorry`
+warning: Challenge.lean:16342:8: declaration uses `sorry`
+warning: Challenge.lean:16361:8: declaration uses `sorry`
+warning: Challenge.lean:16363:8: declaration uses `sorry`
+warning: Challenge.lean:16381:8: declaration uses `sorry`
+warning: Challenge.lean:16404:8: declaration uses `sorry`
+warning: Challenge.lean:16411:8: declaration uses `sorry`
+warning: Challenge.lean:16419:8: declaration uses `sorry`
+warning: Challenge.lean:16432:9: declaration uses `sorry`
+warning: Challenge.lean:16451:8: declaration uses `sorry`
+warning: Challenge.lean:16470:9: declaration uses `sorry`
+warning: Challenge.lean:16494:9: declaration uses `sorry`
+warning: Challenge.lean:16509:8: declaration uses `sorry`
+warning: Challenge.lean:16528:8: declaration uses `sorry`
+warning: Challenge.lean:16569:8: declaration uses `sorry`
+warning: Challenge.lean:16571:8: declaration uses `sorry`
+warning: Challenge.lean:16595:8: declaration uses `sorry`
+warning: Challenge.lean:16669:9: declaration uses `sorry`
+warning: Challenge.lean:16917:9: declaration uses `sorry`
+warning: Challenge.lean:17008:8: declaration uses `sorry`
+warning: Challenge.lean:17139:8: declaration uses `sorry`
+warning: Challenge.lean:17295:8: declaration uses `sorry`
+warning: Challenge.lean:18134:9: declaration uses `sorry`
+warning: Challenge.lean:18161:9: declaration uses `sorry`
+warning: Challenge.lean:18163:9: declaration uses `sorry`
+warning: Challenge.lean:18299:16: declaration uses `sorry`
+warning: Challenge.lean:18322:8: declaration uses `sorry`
+warning: Challenge.lean:18336:18: declaration uses `sorry`
+warning: Challenge.lean:18369:8: declaration uses `sorry`
+warning: Challenge.lean:18371:8: declaration uses `sorry`
+warning: Challenge.lean:18396:9: declaration uses `sorry`
+warning: Challenge.lean:18695:9: declaration uses `sorry`
+warning: Challenge.lean:20060:22: declaration uses `sorry`
+warning: Challenge.lean:20062:8: declaration uses `sorry`
+warning: Challenge.lean:25345:28: declaration uses `sorry`
+warning: Challenge.lean:26284:8: declaration uses `sorry`
+warning: Challenge.lean:27606:9: declaration uses `sorry`
+warning: Challenge.lean:27616:9: declaration uses `sorry`
+warning: Challenge.lean:27628:8: declaration uses `sorry`
+warning: Challenge.lean:28782:8: declaration uses `sorry`
+warning: Challenge.lean:28786:8: declaration uses `sorry`
+warning: Challenge.lean:28788:8: declaration uses `sorry`
+warning: Challenge.lean:28803:8: declaration uses `sorry`
+warning: Challenge.lean:28805:8: declaration uses `sorry`
+warning: Challenge.lean:28807:8: declaration uses `sorry`
+warning: Challenge.lean:29050:8: declaration uses `sorry`
+warning: Challenge.lean:29062:16: declaration uses `sorry`
+warning: Challenge.lean:29089:8: declaration uses `sorry`
+warning: Challenge.lean:29091:8: declaration uses `sorry`
+warning: Challenge.lean:29153:8: declaration uses `sorry`
+warning: Challenge.lean:29197:8: declaration uses `sorry`
+warning: Challenge.lean:29207:8: declaration uses `sorry`
+warning: Challenge.lean:30256:9: declaration uses `sorry`
+warning: Challenge.lean:30276:8: declaration uses `sorry`
+warning: Challenge.lean:30279:8: declaration uses `sorry`
+warning: Challenge.lean:32260:35: declaration uses `sorry`
+warning: Challenge.lean:36161:9: declaration uses `sorry`
+warning: Challenge.lean:36505:9: declaration uses `sorry`
+warning: Challenge.lean:36666:9: declaration uses `sorry`
+warning: Challenge.lean:37163:8: declaration uses `sorry`
+warning: Challenge.lean:37337:8: declaration uses `sorry`
+warning: Challenge.lean:37437:8: declaration uses `sorry`
+warning: Challenge.lean:37497:8: declaration uses `sorry`
+warning: Challenge.lean:37621:8: declaration uses `sorry`
+warning: Challenge.lean:37627:8: declaration uses `sorry`
+warning: Challenge.lean:37630:8: declaration uses `sorry`
+warning: Challenge.lean:37634:8: declaration uses `sorry`
+warning: Challenge.lean:37639:8: declaration uses `sorry`
+warning: Challenge.lean:37643:8: declaration uses `sorry`
+warning: Challenge.lean:37647:8: declaration uses `sorry`
+warning: Challenge.lean:37650:8: declaration uses `sorry`
+warning: Challenge.lean:37658:8: declaration uses `sorry`
+warning: Challenge.lean:37661:8: declaration uses `sorry`
+warning: Challenge.lean:37664:8: declaration uses `sorry`
+warning: Challenge.lean:37672:8: declaration uses `sorry`
+warning: Challenge.lean:37677:8: declaration uses `sorry`
+warning: Challenge.lean:37681:8: declaration uses `sorry`
+warning: Challenge.lean:37684:8: declaration uses `sorry`
+warning: Challenge.lean:37686:8: declaration uses `sorry`
+warning: Challenge.lean:37692:8: declaration uses `sorry`
+warning: Challenge.lean:37699:8: declaration uses `sorry`
+warning: Challenge.lean:37725:8: declaration uses `sorry`
+warning: Challenge.lean:37730:8: declaration uses `sorry`
+warning: Challenge.lean:37732:8: declaration uses `sorry`
+warning: Challenge.lean:37734:8: declaration uses `sorry`
+warning: Challenge.lean:37736:8: declaration uses `sorry`
+warning: Challenge.lean:37738:8: declaration uses `sorry`
+warning: Challenge.lean:37753:8: declaration uses `sorry`
+warning: Challenge.lean:37755:8: declaration uses `sorry`
+warning: Challenge.lean:37757:8: declaration uses `sorry`
+warning: Challenge.lean:37770:8: declaration uses `sorry`
+warning: Challenge.lean:37775:8: declaration uses `sorry`
+[21:20:26] build running, 520 s; built so far: Challenge.olean Cyclotomic.olean CyclotomicInertia.olean 
+ℹ [8930/8939] Built Anchors (13s)
+info: results/Anchors.lean:400:0: Anchors.potentially_unramified_fontaine_mazur: 82 constants in the statement, all from [Init, Mathlib]
+info: results/Anchors.lean:401:0: Anchors.p_curvature_scalar: 101 constants in the statement, all from [Init, Mathlib]
+info: results/Anchors.lean:402:0: Anchors.riemann_hypothesis: 34 constants in the statement, all from [Init, Mathlib]
+info: results/Anchors.lean:403:0: Anchors.p_curvature_on_line: 98 constants in the statement, all from [Init, Mathlib]
+info: results/Anchors.lean:404:0: Anchors.maass_eigenvalues_algebraic: 147 constants in the statement, all from [Init, Mathlib]
+info: results/Anchors.lean:405:0: Anchors.maass_implies_artin: 366 constants in the statement, all from [Init, Mathlib]
+info: results/Anchors.lean:407:0: 'Anchors.potentially_unramified_fontaine_mazur_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/Anchors.lean:408:0: 'Anchors.p_curvature_scalar_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/Anchors.lean:409:0: 'Anchors.riemann_hypothesis_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/Anchors.lean:410:0: 'Anchors.p_curvature_on_line_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/Anchors.lean:411:0: 'Anchors.maass_eigenvalues_algebraic_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/Anchors.lean:412:0: 'Anchors.maass_implies_artin_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/Anchors.lean:414:0: 'Anchors.potentially_unramified_fontaine_mazur' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/Anchors.lean:415:0: 'Anchors.p_curvature_scalar' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/Anchors.lean:416:0: 'Anchors.riemann_hypothesis' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/Anchors.lean:417:0: 'Anchors.p_curvature_on_line' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/Anchors.lean:418:0: 'Anchors.maass_eigenvalues_algebraic' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/Anchors.lean:419:0: 'Anchors.maass_implies_artin' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+ℹ [8932/8939] Built Witnesses (13s)
+info: results/Witnesses.lean:260:0: 'Witnesses.charP_residueField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/Witnesses.lean:261:0: 'Witnesses.not_isUnit_integralClosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/Witnesses.lean:262:0: 'Witnesses.numberField_LF' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/Witnesses.lean:263:0: 'Witnesses.geometric_one' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/Witnesses.lean:264:0: 'Witnesses.algebraic_of_trivial_on_units' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/Witnesses.lean:265:0: 'Witnesses.exists_not_algebraic' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/Witnesses.lean:266:0: 'Witnesses.exists_data' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/Witnesses.lean:267:0: 'Witnesses.exists_isobaric_algebraic' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/Witnesses.lean:268:0: 'Witnesses.exists_matching_one' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+ℹ [8934/8939] Built DedekindZeta (14s)
+info: results/DedekindZeta.lean:774:0: 'DZ.eulerProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/DedekindZeta.lean:775:0: 'DZ.finite_factor' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/DedekindZeta.lean:776:0: 'DZ.infinite_factor' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/DedekindZeta.lean:777:0: 'DZ.core' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/DedekindZeta.lean:778:0: 'DZ.riemann_of_strongArtin' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/DedekindZeta.lean:779:0: 'DZ.exists_of_strongArtin' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/DedekindZeta.lean:780:0: 'dedekindZeta_riemann_hypothesis' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/DedekindZeta.lean:781:0: 'dedekindZeta_riemann_hypothesis'' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+ℹ [8936/8939] Built DirichletL (14s)
+info: results/DirichletL.lean:932:0: 'DL.cyc_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/DirichletL.lean:933:0: 'DL.continuous_galChar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/DirichletL.lean:934:0: 'DL.eulerProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/DirichletL.lean:935:0: 'DL.fin_rho' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/DirichletL.lean:936:0: 'DL.rho_unramified' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/DirichletL.lean:937:0: 'DL.finite_factor_unramified' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/DirichletL.lean:938:0: 'DL.localTransitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/DirichletL.lean:939:0: 'DL.finite_factor_ramified' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/DirichletL.lean:940:0: 'DL.infinite_factor_odd' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/DirichletL.lean:941:0: 'DL.infinite_factor_even' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/DirichletL.lean:942:0: 'DL.invariants_eq_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/DirichletL.lean:943:0: 'DL.completed_eq' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/DirichletL.lean:944:0: 'DL.core' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/DirichletL.lean:945:0: 'DL.riemann_of_strongArtin' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/DirichletL.lean:946:0: 'DL.convention' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/DirichletL.lean:947:0: 'DL.convention_nonvacuous' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/DirichletL.lean:948:0: 'dirichlet_riemann_hypothesis' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/DirichletL.lean:949:0: 'chi4_riemann_hypothesis' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+[21:20:46] build running, 540 s; built so far: Anchors.olean Challenge.olean Cyclotomic.olean CyclotomicInertia.olean DedekindZeta.olean DirichletL.olean Witnesses.olean 
+ℹ [8938/8939] Built CrossChecks (11s)
+info: results/CrossChecks.lean:118:0: 'CrossChecks.erh_implies_ours' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/CrossChecks.lean:119:0: 'CrossChecks.ours_implies_erh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/CrossChecks.lean:120:0: 'CrossChecks.extended_riemann_hypothesis' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: results/CrossChecks.lean:121:0: 'CrossChecks.third_hypothesis_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: results/CrossChecks.lean:122:0: 'CrossChecks.completed_eq_completedLFunction' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Build completed successfully (8939 jobs).
+[21:20:55] end build, exit 0, 549 s
+[21:20:55] start checks: lake env lean results/Checks.lean
+[21:21:15] checks running, 20 s; built so far: Anchors.olean Challenge.olean CrossChecks.olean Cyclotomic.olean CyclotomicInertia.olean DedekindZeta.olean DirichletL.olean Witnesses.olean 
+[21:21:31] end checks, exit 0, 36 s
